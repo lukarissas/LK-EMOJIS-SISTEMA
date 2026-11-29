@@ -1,5 +1,12 @@
 # Historial de cambios
 
+## v0.1.1
+- POS visual con carrito lateral, búsqueda, categorías y controles de cantidad.
+- 14 sabores ficticios con ilustraciones vectoriales y nuevos insumos demo.
+- Migración local del catálogo sin eliminar ventas ni existencias previas.
+- Compilación y despliegue pendientes de verificar.
+
+
 ## v0.1.0 — Prototipo inicial
 - Diez módulos de gestión y configuración de marca/sedes.
 - Registro de ventas demo con descuento de insumos y puntos.
