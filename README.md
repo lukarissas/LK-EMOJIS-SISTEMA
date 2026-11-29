@@ -1,5 +1,5 @@
 # Emojis Management
-**Powered by Lukaris · LK EMOJIS SYSTEM · v0.1.0**
+**Powered by Lukaris · LK EMOJIS SYSTEM · v0.1.1**
 
 Plataforma experimental de gestión multisede orientada a establecimientos de granizados, bebidas y coctelería. Integra operaciones comerciales, inventario, producción y experiencia del cliente en una interfaz centralizada.
 
@@ -12,7 +12,7 @@ Plataforma experimental de gestión multisede orientada a establecimientos de gr
 | Módulo | Alcance actual |
 |---|---|
 | Central | Indicadores y comparación de sedes |
-| POS | Carrito, registro de ventas demo, descuento de insumos por receta |
+| POS | Catálogo visual de 14 sabores, filtros, carrito y descuento de insumos por receta |
 | Inventory | Existencias, entradas y consulta de recetas |
 | Production | Registro simplificado de lotes de base |
 | Supply | Proveedores y transferencias inmediatas |
