@@ -1,5 +1,5 @@
 # Emojis Management
-**Powered by Lukaris · LK EMOJIS SYSTEM · v0.1.1**
+**Powered by Lukaris · LK EMOJIS SYSTEM · v0.1.2**
 
 Plataforma experimental de gestión multisede orientada a establecimientos de granizados, bebidas y coctelería. Integra operaciones comerciales, inventario, producción y experiencia del cliente en una interfaz centralizada.
 
@@ -50,3 +50,6 @@ Sin autenticación, aislamiento real entre empresas, sincronización, pagos, fac
 
 ## Identidad
 Emojis Management es el nombre de trabajo de esta demostración. El núcleo tecnológico es desarrollado por Lukaris. La publicación del código no constituye por sí sola una licencia de reutilización ni una autorización de uso de marcas de terceros.
+
+## Referencia comercial pública
+Fuente: https://emojiscocktail.com/ y https://emojiscocktail.com/terminos-y-condiciones/. Categorías verificadas: Granizados, Micheladas, Cervezas, Bebidas y Shots. Pedidos web gestionados por WhatsApp. Los 18 productos, precios, recetas, existencias y sedes del prototipo son ficticios; no se verificó un directorio oficial de sedes. No se incorpora material gráfico del sitio sin autorización.
