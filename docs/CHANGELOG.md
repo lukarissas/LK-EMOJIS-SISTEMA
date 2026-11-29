@@ -1,5 +1,12 @@
 # Historial de cambios
 
+## v0.1.2
+- Categorías alineadas con la carta pública de Emojis Cocktail.
+- Cuatro productos adicionales ficticios; migración local sin borrar registros.
+- Sedes reales y activos gráficos oficiales pendientes de verificación y autorización.
+- Despliegue aún sin verificar.
+
+
 ## v0.1.1
 - POS visual con carrito lateral, búsqueda, categorías y controles de cantidad.
 - 14 sabores ficticios con ilustraciones vectoriales y nuevos insumos demo.
