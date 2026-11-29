@@ -37,3 +37,5 @@ jobs:
         uses: actions/deploy-pages@v4
 
 # Retry deployment after repository visibility change
+
+# Deploy after Pages source selection
