@@ -1,0 +1,1 @@
+Pendiente: migraciones PostgreSQL, autenticación y RLS. Modelo previsto: tenants, memberships, branches, products, recipes, stock_movements, sales, orders, payments, loyalty_ledger, production_batches, transfers y audit_logs. No se ha conectado una cuenta ni aplicado migraciones.
