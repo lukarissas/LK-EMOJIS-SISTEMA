@@ -1,2 +1,5 @@
 import test from 'node:test';import assert from 'node:assert/strict';import{seed,sell,transfer}from'../src/core.mjs';
 test('sale updates stock and revenue once',()=>{const d=seed();const n=sell(d,d.branches[0],[{id:'p1',qty:2}],'','sale1');assert.equal(n.stock[d.branches[0]].base,9700);assert.equal(n.sales[0].total,24000);assert.equal(sell(n,d.branches[0],[{id:'p1',qty:2}],'','sale1'),n);assert.equal(d.sales.length,0)});test('reject insufficient stock',()=>assert.throws(()=>sell(seed(),'Sede demo 01',[{id:'p1',qty:1000}])));test('transfer conserves stock',()=>{const n=transfer(seed(),'Sede demo 01','Sede demo 02','base',500);assert.equal(n.stock['Sede demo 01'].base,9500);assert.equal(n.stock['Sede demo 02'].base,5500)});
+
+import {upgradePresentation} from '../src/core.mjs';
+test('presentation migration preserves stock and is idempotent',()=>{const d=seed();d.stock[d.branches[0]].base=123;const n=upgradePresentation(d);assert.equal(n.products.length,26);assert.equal(n.stock[d.branches[0]].base,123);assert.deepEqual(upgradePresentation(n),n)});
